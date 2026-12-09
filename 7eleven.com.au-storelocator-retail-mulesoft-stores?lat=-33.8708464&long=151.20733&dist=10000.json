@@ -10321,6 +10321,7 @@
         " ",
         " ",
         " ",
+        " ",
         "Krispykreme",
         "BenJerry",
         "Velocity",
@@ -11133,6 +11134,7 @@
         " ",
         " ",
         " ",
+        " ",
         "BenJerry",
         "Krispykreme",
         "Velocity",
@@ -11224,6 +11226,7 @@
       "isFuelStore": false,
       "hasKiosk": false,
       "features": [
+        " ",
         " ",
         " ",
         " ",
@@ -13133,6 +13136,7 @@
         " ",
         " ",
         " ",
+        " ",
         "BenJerry",
         "Krispykreme",
         "Velocity",
@@ -13917,6 +13921,7 @@
       "isFuelStore": false,
       "hasKiosk": false,
       "features": [
+        " ",
         " ",
         " ",
         " ",
@@ -15112,6 +15117,7 @@
       "isFuelStore": false,
       "hasKiosk": false,
       "features": [
+        " ",
         " ",
         " ",
         " ",
@@ -25840,6 +25846,7 @@
       "isFuelStore": false,
       "hasKiosk": false,
       "features": [
+        " ",
         " ",
         " ",
         " ",
@@ -42384,6 +42391,7 @@
       "isFuelStore": false,
       "hasKiosk": false,
       "features": [
+        " ",
         " ",
         " ",
         " ",
@@ -61040,6 +61048,7 @@
         " ",
         " ",
         " ",
+        " ",
         "Krispykreme",
         "BenJerry",
         "MCO",
@@ -68630,6 +68639,7 @@
         " ",
         " ",
         " ",
+        " ",
         "MCO",
         "MCOPilot",
         "PaPPilot",
@@ -68914,6 +68924,7 @@
       "isFuelStore": false,
       "hasKiosk": false,
       "features": [
+        " ",
         " ",
         " ",
         " ",
@@ -70272,6 +70283,7 @@
       "isFuelStore": false,
       "hasKiosk": true,
       "features": [
+        " ",
         " ",
         " ",
         " ",
@@ -71995,6 +72007,7 @@
       "isFuelStore": false,
       "hasKiosk": true,
       "features": [
+        " ",
         " ",
         " ",
         " ",
@@ -74988,7 +75001,7 @@
         "postcode": "4878",
         "extra": ""
       },
-      "phone": "0487209816",
+      "phone": "07 40481900",
       "fax": "",
       "allHours": true,
       "isActive": true,
@@ -75225,7 +75238,7 @@
         "postcode": "4868",
         "extra": ""
       },
-      "phone": "0474761248",
+      "phone": "07 4036700",
       "fax": "",
       "allHours": true,
       "isActive": true,
@@ -77153,7 +77166,7 @@
         "postcode": "2217",
         "extra": ""
       },
-      "phone": "0473548662",
+      "phone": "02 85668400",
       "fax": "",
       "allHours": false,
       "isActive": true,
@@ -77728,7 +77741,7 @@
         "postcode": "2200",
         "extra": ""
       },
-      "phone": "0460960528",
+      "phone": "02 87094700",
       "fax": "",
       "allHours": true,
       "isActive": true,
@@ -77871,7 +77884,7 @@
         "postcode": "2650",
         "extra": ""
       },
-      "phone": "0409717482",
+      "phone": "02 69381200",
       "fax": "",
       "allHours": true,
       "isActive": true,
@@ -79393,7 +79406,7 @@
         "postcode": "6105",
         "extra": ""
       },
-      "phone": "",
+      "phone": "0418878493",
       "fax": "",
       "allHours": false,
       "isActive": true,
@@ -79561,7 +79574,7 @@
         "postcode": "4506",
         "extra": ""
       },
-      "phone": "0407151312",
+      "phone": "0754291800",
       "fax": "",
       "allHours": true,
       "isActive": true,
@@ -79626,6 +79639,90 @@
         "countryId": "AU",
         "regionId": 1714,
         "region": "Queensland"
+      }
+    },
+    {
+      "storeId": "3105",
+      "distance": 3274.6227930477,
+      "name": "Haynes West",
+      "location": [
+        -32.16443294079,
+        115.97287976707
+      ],
+      "centre": "",
+      "address": {
+        "address1": "Lot 25 (No. 6) Daintree Street",
+        "address2": "",
+        "suburb": "Hilbert",
+        "state": "WA",
+        "postcode": "6112",
+        "extra": ""
+      },
+      "phone": "0428719212",
+      "fax": "",
+      "allHours": true,
+      "isActive": true,
+      "isDigitalDisplay": false,
+      "isFuelStore": false,
+      "hasKiosk": false,
+      "features": [
+        "Alt Milk"
+      ],
+      "ParcelMate": [],
+      "fuelOptions": [],
+      "atm": false,
+      "isBrandNewStore": false,
+      "isFranchiseOpp": false,
+      "franchiseSuburb": "",
+      "franchiseTransferAmount": "",
+      "franchiseFee": "",
+      "franchiseApplicationFee": "",
+      "franchisePaidInCapital": "",
+      "franchiseEstimatedCost": "",
+      "allowStoreDelivery": false,
+      "openingHours": [
+        {
+          "day_of_week": 0,
+          "start_time": "12:00 am",
+          "end_time": "11:59 pm"
+        },
+        {
+          "day_of_week": 1,
+          "start_time": "12:00 am",
+          "end_time": "11:59 pm"
+        },
+        {
+          "day_of_week": 2,
+          "start_time": "12:00 am",
+          "end_time": "11:59 pm"
+        },
+        {
+          "day_of_week": 3,
+          "start_time": "12:00 am",
+          "end_time": "11:59 pm"
+        },
+        {
+          "day_of_week": 4,
+          "start_time": "12:00 am",
+          "end_time": "11:59 pm"
+        },
+        {
+          "day_of_week": 5,
+          "start_time": "12:00 am",
+          "end_time": "11:59 pm"
+        },
+        {
+          "day_of_week": 6,
+          "start_time": "12:00 am",
+          "end_time": "11:59 pm"
+        }
+      ],
+      "specialOpeningHours": [],
+      "timeSlot": "",
+      "region": {
+        "countryId": "AU",
+        "regionId": 1723,
+        "region": "Western Australia"
       }
     }
   ]
